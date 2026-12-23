@@ -4,7 +4,7 @@
 
 <!-- repomap:auto:start (tools/repomap.py — لا تعدّل يدوياً) -->
 ## Code index (auto)
-> 24 ملفاً · 4958 سطراً. للتفاصيل: Grep باسم الرمز ثم Read بنطاق أسطر، لا تقرأ الملفات الكبيرة كاملة.
+> 24 ملفاً · 4963 سطراً. للتفاصيل: Grep باسم الرمز ثم Read بنطاق أسطر، لا تقرأ الملفات الكبيرة كاملة.
 > الأكبر: TranscriptViewer.tsx 1156 · server.ts 735 · exportUtils.ts 524 · App.tsx 517 · AudioRecorder.tsx 358 · AIToolsModal.tsx 273 · FileUploader.tsx 170 · LanguageSelector.tsx 159
 
 ### ./
@@ -36,5 +36,5 @@
 - httpClient.ts (104): apiRequest
 - storage.ts (58): getSavedTranscriptions, saveTranscriptionToHistory, updateTranscriptionInHistory, deleteTranscriptionFromHistory, clearTranscriptionHistory
 ### tools/
-- repomap.py (146): files, symbols, build, main
+- repomap.py (151): files, symbols, build, main
 <!-- repomap:auto:end -->
